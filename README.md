@@ -24,8 +24,9 @@
 <tr>
 <!-- Python -->
 <td align="center" width="110">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" width="55" height="55" alt="Python"><br>
-<strong>Python</strong>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+    width="55" height="55" alt="Python"><br>
+    <strong>Python</strong>
 </td>
 <td align="center" width="110">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="55" height="55" alt="SQL Server"><br>
@@ -70,8 +71,9 @@
 </td>
 <!-- GitHub -->
 <td align="center" width="110">
-<img src="https://techstack-generator.vercel.app/github-icon.svg" width="55" height="55" alt="GitHub"><br>
-<strong>GitHub</strong>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+    width="55" height="55" alt="GitHub"><br>
+    <strong>GitHub</strong>
 </td>
 <td align="center" width="110">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="55" height="55" alt="Docker"><br>
@@ -89,8 +91,9 @@
 <tr>
 <!-- Java -->
 <td align="center" width="110">
-<img src="https://techstack-generator.vercel.app/java-icon.svg" width="55" height="55" alt="Java"><br>
-<strong>Java</strong>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+    width="55" height="55" alt="Java"><br>
+    <strong>Java</strong>
 </td>
 <td align="center" width="110">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="55" height="55" alt="Linux"><br>
